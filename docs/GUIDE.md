@@ -1,276 +1,126 @@
 # Pocket DRS user guide
 
-Pocket DRS checks close leg before wicket calls, known as LBW, using video from one phone. LBW is
-a way a batter can be given out in cricket, when the ball would have hit the stumps but hit their
-body first. You mark the stumps on the video, and the app works out where the ball pitched, where
-it would have crossed the stumps, and gives a verdict under cricket's Law 36. It also shows the
-ball's speed when it can work that out.
+Pocket DRS checks leg before wicket (LBW) calls from one phone video. You mark the stumps, and it
+works out where the ball pitched, where it hit the batter and whether it was going on to hit the
+stumps, under Law 36.
 
-Pocket DRS is a coaching and training tool, not an official umpiring tool. It cannot tell whether
-the ball hit the bat before the pad, so if the ball hit the bat first, the batter is not out
-however the app calls it. It needs a red or pink ball in good light. It does not track a white
-ball reliably.
-
-![Home screen](images/4_home.png)
+It is for coaching and practice, not for umpiring a match. It uses one camera where match systems
+use several, and it hasn't been measured against one of them. It can't tell bat from pad, so on an Out it
+asks you if the ball hit the pad first. It can't see a no ball either, so watch the bowler's foot yourself.
 
 ## Get the app
 
 Pocket DRS runs on Android 7.1.1 or newer. Download it from the
 [latest release](https://github.com/kafle1/pocket-drs/releases/latest):
 
-- **pocket-drs-arm64.apk** works on most phones. Start with this one.
-- **pocket-drs-arm32.apk** is for older and budget phones. Use it if Android says the first file can't be installed.
+- `pocket-drs-arm64.apk` works on most phones. Start with this one.
+- `pocket-drs-arm32.apk` is for older phones, if Android says the first file can't be installed.
 
-Each file is about 20 MB. Open it on your phone, and allow installs from your browser when Android
-asks. When the app opens, tap **Continue with Google** to sign in.
+Open the file on your phone, allow installs from your browser when Android asks, and tap
+**Continue with Google**.
 
-Every account gets 5 free reviews a day, and the home screen shows how many are left. Each phone
-also gets 5 a day, so a phone shared by several people runs out after 5 reviews in total. Only a
-ball that gets a call uses one up; a ball that fails or gets no call doesn't count. When they run
-out, the app tells you the time you get 5 more.
+On an iPhone, or any phone without the app, open [the website](https://pocket-drs-app.web.app) in
+Safari or Chrome. Google sign-in doesn't work inside the Instagram, Facebook or Messenger browser.
 
-On an iPhone, or any phone without the app, open
-[the PocketDRS website](https://pocket-drs-app.web.app) in Safari or
-Chrome. Sign in there, pick the batter, the ball and what the umpire gave, then pick a clip you've
-already filmed, mark the stumps and check the ball.
-Google sign-in doesn't work inside the Instagram, Facebook or Messenger browser, so open the link
-in Safari or Chrome.
+Every account gets 5 free reviews a day, and so does every phone, so a shared phone runs out after
+5 in total. A ball that gets a call uses one up, and so does a clip that
+is still not finished after five minutes. After 20 clips without a call in a day, nothing more
+can be sent until the next day.
 
-## Before you film
+## Film it right
 
-**Gear.** You need a phone and a tripod or another way to hold the phone still. A phone mount that
-grips a tripod works well. Handheld footage moves too much for the app to track the ball.
+A clip that breaks one of these usually comes back as no call.
 
-**Where to put the tripod.** Stand the tripod behind the bowler's stumps, looking straight down
-the pitch towards the batter. Both sets of stumps, the bowler's and the batter's, must be in
-frame. The app checks this when you mark the stumps: if the marks show the phone standing on the
-pitch instead of behind it, the app asks you to move back and re-mark. Stay close: a few metres back with
-the zoom off. From more than 10 m back the app can't judge distance down the pitch and gives no call.
+- Put the phone on a tripod behind the batter's stumps, half a metre to a metre to the off side. From straight
+  behind, the batter hides the ball. Use a net in front of it, or stand well back.
+- Set it at head height, about 1.8 m, and 3 metres behind the stumps, with the zoom off. From more than
+  10 metres back, or held in the hand, no call can be made.
+- When a left-hander takes over from a right-hander, or the other way round, move the phone to the other side
+  and mark the stumps again.
+- If the keeper stands up to the stumps, mark them before the keeper comes up.
+- Keep the tops and feet of both sets of stumps in the picture from start to finish.
+- Film at 60 frames a second, not in slow motion. The app's own camera does this for you. On an iPhone, set it
+  first under Settings, Camera, Record Video, 1080p at 60 fps.
+- Film on a dry pitch in good light, because wet patches shine and hide the ball. Keep other balls and anything
+  of the ball's colour out of the picture.
+- Start recording before the run-up, because phones drop pictures in the first half second. Stop once the ball
+  has reached the batter.
+- Send the camera's own video. One sent through a chat has lost frames.
 
-**Height.** Set the tripod at about chest height. This keeps both sets of stumps clearly apart in
-the frame, without tilting the phone down too far. Use the main camera lens, not the ultra-wide.
-Don't move the tripod during a session. If it gets knocked, start a new session and mark again.
+Many balls get no call. If it isn't sure, it says so. The phone can stand behind the bowler's stumps too, in
+line with them, but from there it almost never says Out.
 
-**Framing.** Keep the phone in portrait, the tall way up, with the full pitch running from the
-bottom of the frame to the top. Leave a little space around both sets of stumps so a stump is
-never right at the edge.
+A leather ball should be red or pink and a tennis ball bright yellow. White balls aren't tracked.
 
-**Light.** Film in good daylight. The app finds the ball by its colour, and a dim or shadowed
-pitch makes that harder.
+## Set your pitch
 
-**Ball colour.** Use a red or pink ball. Those are the two colours the app is built to track.
+The app asks for this once and then shows it as one line you can change: which stumps the phone stands
+behind, the batter's hand, the ball, the pitch length and the stump size. They set the scale for everything else, so measure a short or
+street pitch before using it.
 
-**Frames a second.** The app checks up to 60 frames of video for every second of the delivery.
-When you record inside the app with **Start a session**, it sets your phone's camera to 60 frames
-a second for you, so you don't need to change anything. If you record with your phone's own camera
-app instead, for **Analyse a video** or the website, set it to 60 frames a second first. Most
-phones film at 30 by default, and at 30 the app usually can't make a call. On an iPhone, open
-Settings, then Camera, then Record Video, and pick 1080p at 60 fps.
+## Check a ball
 
-Watch the short filming guide, made from a real delivery checked by the app:
+Tap **Review a ball**. The camera opens with brackets to fit both sets of stumps in, and a line that
+turns white when the phone is level. Tap **Mark the stumps**, mark them once, then press **Ball**
+right after each delivery. The volume keys and a cheap Bluetooth camera remote press it too, so nobody
+touches the phone. The phone says each call out loud, unless it is on silent
+or you switch the voice off at the top. The last 5 seconds are cut and sent. When a left-hander comes in,
+tap **Left-hander** above the Ball button first. The app then asks whether you move the phone to the new off
+side or keep it where it is, where fewer balls get a call.
 
-[![Filming guide: tap to play the video](media/filming-guide.jpg)](media/filming-guide.mp4)
+Your marks are kept for as long as the phone stands where it stood. The phone's own motion sensors tell when it
+was touched. Then the app looks for both sets of stumps in the picture, also between the balls, and carries on
+if it sees them. If it can't, it says so. Mark the stumps again, and the ball it just filmed waits on the home
+screen for its own marks. A phone without a gyroscope can't feel a touch, so there it looks on every ball.
 
-## Marking the stumps
+**Use a clip from your phone** is for a video you already have. Drag the ends in to the delivery, pick
+a frame where all six stumps are clear, and mark them. A ball you leave half done waits on the home
+screen until you carry on or delete it.
 
-Both flows, recording a session and analysing a saved clip, ask you to mark the stumps on a still
-frame from the video. You do this by tapping eight corners, one set of four for each end. Tap
-them in this order:
+Mark the 8 corners in the order the screen gives: the far stumps, then the near ones, each top left,
+top right, bottom right, bottom left. Hold and slide to aim with the magnifier, and lift to place.
+Drag a mark to move it, or pinch to zoom in on it. If a pad hides one corner, tap **Can't see it**; only one can be left out.
 
-1. Batter's stumps, top left
-2. Batter's stumps, top right
-3. Batter's stumps, bottom right
-4. Batter's stumps, bottom left
-5. Bowler's stumps, top left
-6. Bowler's stumps, top right
-7. Bowler's stumps, bottom right
-8. Bowler's stumps, bottom left
+A check takes about a minute. You can lock the phone or film the next ball, and a notification brings
+you back to the call. With no signal the ball waits on the phone and sends itself once you are
+back online. A ball filmed after the day's free reviews are gone stays on the phone, and its page
+shows **Try again** once they are back. If the app is closed, it carries on the next time you open it.
 
-The batter's stumps are the far set, at the striker's end. The bowler's stumps are the near set,
-closest to the camera. If a set of four taps does not form a sensible rectangle, the app shows a
-message telling you to tap that end's four corners again in order: top left, top right, bottom
-right, then bottom left.
+## Read the result
 
-![Marking the stumps](images/3_stumps.png)
+You see where the ball pitched, where it hit, and whether it was going on to the stumps, and then the call.
+Out and not out are given only when the other answer is very unlikely. When the ball is too close to call, you are
+asked what the umpire gave, and that decision stands as umpire's call. When the clip can't support a call you get
+no call, with the reason and what to change. No call isn't a not out. A ball that bounces twice before the batter
+gets no call either, because by the laws it's a no ball.
 
-Tips for tapping accurately:
+The phone can't see the bat, so an Out reads **Out, if pad first** until you open it and say whether the ball
+hit the pad first. If it didn't, the ball becomes **Not out, bat first**.
 
-- Pinch to zoom in on the frame before you tap, so each corner is easier to hit.
-- After placing a mark, you can drag it to fine-tune the spot. Dragging moves the mark slowly, for
-  precision, and a small magnified view appears above or below your finger so the corner stays in
-  view while you adjust it.
-- Use **Fit to screen** to zoom back out and see all eight marks at once.
-- Use **Undo** to remove your last mark, or **Clear all** to start over.
-- The **Continue** button only turns on once all eight marks are placed.
-- Marking the stumps a little off still gives a call, but a call from careful marks is more
-  reliable. If the app's warnings mention the stump marks, re-marking them more carefully often
-  fixes it.
+When a ball hits outside the line of off stump, or too close to it to be sure, and the call turns on it, you
+are asked whether the batter played a shot before you see the call. Every result names the batter's hand, and a
+tap changes it. If the other hand gets another call, the call names it too: **Not out, for a right-hander**. You
+can change your answers later under **Details**, which doesn't send the ball again or use a free review.
 
-## Recording a session or analysing a saved clip
+**Details** also says how many centimetres the ball could be off at the stumps, and which pitch length and stumps it
+was judged with.
 
-Pocket DRS has two ways to check a delivery, both from the home screen.
+A ball without a call still shows its speed, where it pitched and how far it turned, when those were measured.
 
-### Start a session
+The replay runs your own clip and stops where the ball pitched and where it hit the pad. The red line is the ball
+as the camera saw it. With a call, it turns blue from the pad on, where the app thinks the ball was going, and the
+stumps light up. The ball then flies once more in 3D, which you can turn with a finger. A ball without a call shows
+only the red line, and **3D** has its path too when it was measured. The speed and where the ball pitched are
+close, not exact: **Details** says how far off the speed may be, and the picture of the day draws a streak as long as the
+doubt in place of a dot. What can't be measured well enough is left out. A review with a call can be shared as a short clip.
 
-Use this when you are filming live, ball after ball. Tap **Start a session**. The phone's camera
-opens. A message tells you to stand the phone behind the bowler's stumps with both sets of stumps
-in view, then tap **Mark stumps**.
+If a result looks wrong, **Mark the stumps again** sends the same ball with new marks, and **Details** lets you
+change the pitch length and the stumps. Another call on it uses another free review.
 
-Mark the eight stump corners as described above, then tap **Continue**. Choose the batter's
-handedness, **Right-handed** or **Left-handed**. Now you are ready to record deliveries.
-
-After each ball is bowled, tap **Ball**, or press a volume key on your phone. The app cuts the
-last four seconds of video, which should cover the delivery, and sends it off for checking. A card
-appears in a list showing that ball's progress: uploading, then analysing, then the result once
-it's ready. Tap a card to open its full result. Swipe a card away to remove it from the list.
-
-If you leave a session before it's done, a dialog asks **Leave session?** and warns that the
-results there will be lost, with **Stay** and **Leave** buttons.
-
-### Analyse a video
-
-Use this when you already have a clip, either recorded earlier or just filmed. Tap **Analyse a
-video**. Set the batter's handedness with the **Right-handed** / **Left-handed** switch, then tap
-**Record video** to film one now, or **Choose from phone** to pick an existing clip.
-
-Next, trim the clip down to just the delivery. Drag the two handles on the timeline to the ball
-leaving the bowler's hand and to it reaching the batter, then tap **Use this part**. You need to
-keep at least 0.2 seconds of video.
-
-Then pick a clear, sharp frame from that trimmed part to mark the stumps on. Scrub through the
-video, or step forward and back in tenths of a second, then tap **Use this frame**.
-
-Mark the eight stump corners as described above, then tap **Continue**. The app sends the clip off
-for checking.
-
-Watch the whole flow in a 36 second video, from opening the app to the 3D view:
-
-[![App walkthrough: tap to play the video](media/app-walkthrough.jpg)](media/app-walkthrough.mp4)
-
-## Reading the result
-
-Once a ball has been checked, you see the video with the ball's path drawn over it, a verdict if
-one was reached, and any measurements the app could work out.
-
-**The verdict.** A coloured banner reads **Out**, **Not out**, or **Umpire's call**, matching what
-an on-field umpire's decision review would show. Below it, a line of text explains the call. If the
-app also has a warning about the check, such as the stump marks being a little off, that line shows
-too, under the reason, even when there is a banner above it.
-
-**No call.** A grey No call banner means the app could not reach a confident verdict, usually
-because the stump marks, the video, or the ball's visibility made the path too uncertain. The video
-still shows the path the app tracked, as the next section explains. A line of text explains why,
-using the same wording as the [Troubleshooting](#troubleshooting) table below.
-
-**The path overlay.** Blue lines show the pitch and the area between the stumps, worked out from
-your stump marks. Yellow lines show the two sets of stumps. A red line traces where the camera saw
-the ball fly. When the app reaches a call, that red line continues on to the stumps, showing the
-estimated rest of the path, and a small red dot marks where the ball pitched. When there is no
-call, only the tracked part of the flight shows, with no estimated line and no pitching dot. If the
-app never spotted the ball at all, no red line shows.
-
-![Result screen](images/1_result.png)
-![Result screen in dark mode](images/6_dark_result.png)
-
-**Speed, swing, and spin.** Three small tiles show the ball's speed, how much it swung through the
-air in centimetres, and how much it spun or turned off the pitch in degrees. Speed shows in
-kilometres or miles an hour, whichever you picked in Settings. When the app could not work one of
-these out, it shows a dash instead of a number.
-
-**View in 3D.** When the app reaches a call, tap **View in 3D** to open the delivery in a 3D view
-in your phone's browser, so you can look at the path from any angle. This button is not there when
-there is no call, since the 3D view needs the full estimated path.
-
-![The 3D view](images/2_3d.png)
-
-To check another ball, tap **Check another ball** on the analyse flow, or **Back to session** to
-return to a session you're recording.
-
-## Troubleshooting
-
-If a message below appears, here is what it means and what to try.
-
-### Connection and server problems
-
-| Message you see | What it means | What to do |
-|---|---|---|
-| Can't reach the server. Check your internet, or try again later. | Your phone could not reach the server. Your internet is probably down. | Check your Wi-Fi or mobile data, then try again. |
-| No reply in time. Check your internet, or try again later. | The server took too long to answer. | Check your connection, then try again. |
-| The server is off right now. Try again later. | The server's computer is online, but the checking program on it is not running. | Try again later. |
-| You've used today's 5 free reviews on this account or this phone. | Your account, or this phone, has used today's free reviews. | Come back at the time the message gives. |
-| The server is busy. Try this ball again in a minute. | The public server has too many jobs running at once. | Wait a minute, then try again. |
-| Something went wrong checking this ball. Try again. | The server hit an error while checking. | Try again. If it keeps happening, the server may be down. |
-| The server no longer has this ball, maybe after a restart. Send it again. | The server restarted while checking your ball, or the ball is more than a day old. | Tap the circular arrow next to the ball to send it again. |
-| Lost the connection while checking this ball. Try again. | The app lost touch with the server partway through checking. | Check your connection and try again. |
-| This ball took too long to check. Try again. | The check ran longer than the app waits for. | Try again, ideally on a better connection. |
-| Could not check this ball. Try again. | The server sent back something the app could not read. | Try again. |
-
-### Problems with the video or stump marks
-
-| Message you see | What it means | What to do |
-|---|---|---|
-| No ball found. Check the ball is clearly visible, or re-mark the stumps. | The app could not spot a ball at all in the clip. | Use a red or pink ball, film in good light, and re-mark the stumps. |
-| The stump marks don't line up. Zoom in and re-mark the corners of both sets of stumps. | Your eight taps don't describe a shape the app can make sense of. | Zoom in and re-mark both sets of stumps carefully. |
-| The stump marks put the phone somewhere it can't be. Mark the batter's stumps first, then the bowler's. | The marks imply an impossible camera position. | Re-mark the stumps, batter's end first, then bowler's end. |
-| The stump marks don't look like two sets of stumps. Re-mark the corners of both. | The two rectangles you marked don't look like a real pitch from this angle. | Re-mark both ends of the pitch. |
-| The stump marks put the phone on the pitch. It must stand behind one set of stumps, looking down the pitch. Re-mark the stumps. | The marks suggest the camera is standing on the pitch rather than behind it. | Move the tripod behind one set of stumps and re-mark. |
-| Could not open the video. | The app could not open the video file at all. | Try a different clip. |
-| No frames in the selected part of the video. | The trimmed part of the clip has no usable video in it. | Trim a different, longer part of the clip. |
-
-### Warnings that come with the result
-
-These appear as the explanation text under a result. Some only show up when the app could not
-reach a verdict, alongside another message like the ones above; if a verdict was reached, you may
-not always see every one of these even when it applies.
-
-| Message you see | What it means | What to do |
-|---|---|---|
-| the stump marks are a little off; re-marking them gives a surer call | The app gave a verdict, but your stump marks were not very precise. | Re-mark the stumps more carefully next time for a surer call. |
-| no ball found; use a red or pink ball in good light, with the whole pitch in view | The app never spotted the ball moving through the frame. | Use a red or pink ball, film in good light, with the whole pitch in view. |
-| no call, as the ball was still in flight where the check stopped; trim the clip to just the delivery | The clip or the frame limit ran out while the ball was still moving. | Trim the clip closer to just the delivery, from release to the batter. |
-| no call, as the phone was about X m behind the stumps; stand right behind the bowler's stumps with the zoom off | From far back, zoomed in, the picture squashes the pitch so the app can't tell how far the ball has travelled. | Film again from right behind the bowler's stumps, with the zoom off. |
-| no call, as the ball was lost before it reached the batter; film against a plain background with the ball in view up to the pad | The app stopped seeing the ball well before it got to the batter, so where it last saw it isn't the impact. | Film against a plain background and keep the ball in view all the way to the pad. |
-| the ball's path doesn't match the stump marks; re-mark the stumps or try a clearer clip | The ball's tracked path and your stump marks don't agree well enough. | Re-mark the stumps, or try a sharper, steadier clip. |
-| no bounce seen, so the ball was treated as a full toss | The app didn't see the ball pitch, so it assumed it reached the batter without bouncing. | If the ball did bounce, try a clip where the bounce is clearly visible. |
-| the ball's path couldn't be carried on to the stumps; try a clip where the ball stays in view up to the batter | The ball went out of frame too early to predict its path to the stumps. | Film so the ball stays in view up to the batter. |
-| the stump marks aren't precise enough for a call; zoom in and re-mark the corners | The app could not tell how precise your taps were. | Zoom in and re-mark the corners carefully. |
-| the ball's path is too unsure to call; re-mark the stumps or try a clearer clip | The estimated path has too much uncertainty for a safe verdict. | Re-mark the stumps, or try a clearer, steadier clip. |
-| speed not shown, as the ball was seen too briefly to time it; keep the bowler's hand in view | The ball was visible for too short a stretch to time it. | Keep the bowler's hand and the start of the delivery in view. |
-| speed not shown, as the stump marks leave it unsure; zoom in and re-mark the corners | Small errors in the stump marks change the speed more than the ball's path does. | Zoom in and tap the stump corners again. |
-| filmed at about 30 frames a second; set the camera to 60 frames a second for a surer call | The clip has half the pictures a second the app wants, so the ball is seen in fewer places and calls are less sure. | Set your camera to 60 frames a second and film again. |
-| only the first X.X s were checked; trim the clip to just the delivery | The clip was longer than the app checks in one go. | Trim the clip down to just the delivery before sending it. |
-
-## Settings
-
-Open Settings from the gear icon on the home screen.
-
-- **Appearance.** Choose **System**, **Light**, or **Dark** for the app's theme.
-- **Units.** Choose **km/h** or **mph** for the ball's speed.
-- **Pitch.** Set the pitch length, from the batter's stumps to the bowler's stumps. This sets the
-  scale for speed and the 3D view. Tap **Full size** for a standard pitch, 20.12 metres (22
-  yards), or enter your own length between 10 and 25 metres for a shorter net.
-- **Storage.** On phones, a switch called **Delete recordings after analysis** removes clips you
-  record in the app once you leave the result screen.
-- **About.** Shows the app version and a **Privacy policy** link.
-
-## Admin panel
-
-Admins see an **Admin** item in their account menu in the app, and can open `/admin` on the
-website. Both show the same things:
-
-- **Stats**: how many people and premium people there are, and how many reviews ran and failed
-  today.
-- **People**: search by email and make someone premium or free. You can also add an email as
-  premium before that person has signed in. Free reviews come back by themselves each day.
-- **Recent reviews**: the latest reviews and how each one ended (a verdict, no call, or failed),
-  so you can help someone at the ground.
+Every ball stays on your phone until you delete it: hold it on the home screen, or open **Details**.
 
 ## Privacy
 
-You sign in with your Google account, and there are no ads. The server deletes your video once it
-has finished checking it, and keeps only the numbers from the result for a day. Read the full
-[privacy policy](privacy-policy.md) for exactly what leaves your phone.
-
-## Screenshots
-
-![Settings screen](images/5_settings.png)
+The server deletes your video once it has checked it, and the result after a day. The
+[privacy policy](privacy-policy.md) says exactly what leaves your phone. Delete your account in
+**Settings**, or at [pocket-drs-app.web.app/delete-account](https://pocket-drs-app.web.app/delete-account).
