@@ -251,7 +251,7 @@ Open Settings from the gear icon on the home screen.
   yards), or enter your own length between 10 and 25 metres for a shorter net.
 - **Storage.** On phones, a switch called **Delete recordings after analysis** removes clips you
   record in the app once you leave the result screen.
-- **About.** Shows the app version.
+- **About.** Shows the app version and a **Privacy policy** link.
 
 ## Admin panel
 
