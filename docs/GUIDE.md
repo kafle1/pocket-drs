@@ -64,14 +64,15 @@ Tap **Review a ball**. The camera opens with brackets to fit both sets of stumps
 turns white when the phone is level. Tap **Mark the stumps**, mark them once, then press **Ball**
 right after each delivery. The volume keys and a cheap Bluetooth camera remote press it too, so nobody
 touches the phone. The phone says each call out loud, unless it is on silent
-or you switch the voice off at the top. The last 5 seconds are cut and sent. When a left-hander comes in,
+or you switch the voice off at the top. Turn the volume up before you mark the stumps, as the volume keys press
+**Ball** after that. The last 5 seconds are cut and sent. When a left-hander comes in,
 tap **Left-hander** above the Ball button first. The app then asks whether you move the phone to the new off
 side or keep it where it is, where fewer balls get a call.
 
 Your marks are kept for as long as the phone stands where it stood. The phone's own motion sensors tell when it
 was touched. Then the app looks for both sets of stumps in the picture, also between the balls, and carries on
-if it sees them. If it can't, it says so. Mark the stumps again, and the ball it just filmed waits on the home
-screen for its own marks. A phone without a gyroscope can't feel a touch, so there it looks on every ball.
+if it sees them. If it can't, it says so. Mark the stumps again, or keep filming: those balls wait on the home
+screen for their own marks. A phone without a gyroscope can't feel a touch, so there it looks on every ball.
 
 **Use a clip from your phone** is for a video you already have. Drag the ends in to the delivery, pick
 a frame where all six stumps are clear, and mark them. A ball you leave half done waits on the home
@@ -91,11 +92,11 @@ shows **Try again** once they are back. If the app is closed, it carries on the 
 You see where the ball pitched, where it hit, and whether it was going on to the stumps, and then the call.
 Out and not out are given only when the other answer is very unlikely. When the ball is too close to call, you are
 asked what the umpire gave, and that decision stands as umpire's call. Without an umpire it is no call. When the clip
-can't support a call you get no call too, with the reason and what to change. No call isn't a not out. A ball that bounces twice before the batter
-gets no call either, because by the laws it's a no ball.
+can't support a call you get no call too, with the reason and what to change. No call isn't a not out. A ball that
+bounces twice before the batter gets no call either, because by the laws it's a no ball.
 
 The phone can't see the bat, so an Out reads **Out, if pad first** until you open it and say whether the ball
-hit the pad first. If it didn't, the ball becomes **Not out, bat first**.
+hit the pad first. If it didn't, the ball becomes **Not out, bat first**. If nobody can tell, it stays as it is.
 
 When a ball hits outside the line of off stump, or too close to it to be sure, and the call turns on it, you
 are asked whether the batter played a shot before you see the call. Every result names the batter's hand, and a
