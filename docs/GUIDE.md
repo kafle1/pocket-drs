@@ -34,7 +34,7 @@ A clip that breaks one of these usually comes back as no call.
 - Put the phone on a tripod behind the batter's stumps, half a metre to a metre to the off side. From straight
   behind, the batter hides the ball. Use a net in front of it, or stand well back.
 - Set it at head height, about 1.8 m, and 3 metres behind the stumps, with the zoom off. From more than
-  10 metres back, or held in the hand, no call can be made.
+  10 metres back no call can be made, and held in the hand it moves too much.
 - When a left-hander takes over from a right-hander, or the other way round, move the phone to the other side
   and mark the stumps again.
 - If the keeper stands up to the stumps, mark them before the keeper comes up.
@@ -90,8 +90,8 @@ shows **Try again** once they are back. If the app is closed, it carries on the 
 
 You see where the ball pitched, where it hit, and whether it was going on to the stumps, and then the call.
 Out and not out are given only when the other answer is very unlikely. When the ball is too close to call, you are
-asked what the umpire gave, and that decision stands as umpire's call. When the clip can't support a call you get
-no call, with the reason and what to change. No call isn't a not out. A ball that bounces twice before the batter
+asked what the umpire gave, and that decision stands as umpire's call. Without an umpire it is no call. When the clip
+can't support a call you get no call too, with the reason and what to change. No call isn't a not out. A ball that bounces twice before the batter
 gets no call either, because by the laws it's a no ball.
 
 The phone can't see the bat, so an Out reads **Out, if pad first** until you open it and say whether the ball
@@ -118,6 +118,15 @@ If a result looks wrong, **Mark the stumps again** sends the same ball with new 
 change the pitch length and the stumps. Another call on it uses another free review.
 
 Every ball stays on your phone until you delete it: hold it on the home screen, or open **Details**.
+
+## On the website
+
+The website checks one clip at a time. Film it with your phone's camera, or choose one, cut it to the delivery and mark
+the stumps the same way. Keep the page open until the clip is sent. After that you can close it, and the call is there
+when you open the page again in the same browser within a day.
+
+It keeps no list of your balls: once you have seen a call and left it, it is gone. Share it first if you want to keep it.
+It has no camera page of its own, no day page and no voice.
 
 ## Privacy
 

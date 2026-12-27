@@ -31,8 +31,7 @@ When you send a ball, our server in Central India gets the clip and what you tol
 stump marks, the batter's hand, the pitch length, the stumps and the ball. If you are asked after
 the check whether a shot was played, whether the ball hit the pad first or what the umpire gave,
 your answer stays on your phone. Only when you then mark the same ball again in the app does your
-answer about the shot go along. Older versions of the app and the website send both answers with
-every ball. The app and the website send only the part you cut, without sound. If the website can't
+answer about the shot go along. App versions before 3.0.0 send both answers with every ball. The app and the website send only the part you cut, without sound. If the website can't
 cut a kind of video, it sends the whole one.
 
 - The clip is deleted as soon as the server has finished checking it.
