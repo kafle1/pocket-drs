@@ -1,6 +1,6 @@
 # Pocket DRS privacy policy
 
-Last updated: 26 December 2026
+Last updated: 28 December 2026
 
 This page explains what Pocket DRS collects, why, and how long it keeps it. Pocket DRS has no ads
 and never sells your data.
