@@ -60,6 +60,11 @@ started, finished or failed, and the call (out, not out, umpire's call or none).
 videos are never sent in these events. Google Analytics also collects general details it gathers in
 every app that uses it, such as the phone or browser model, the app version and a rough country.
 
+## Looking for a newer app
+
+When it opens, at most once an hour, the Android app asks our download page on Cloudflare for the number of the newest
+version. Only your network address goes along, as with any web page.
+
 ## What stays on your phone
 
 - Every ball you send, with its clip, the frame you marked and the result, until you delete it or

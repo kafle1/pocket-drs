@@ -1,20 +1,20 @@
 # Pocket DRS
 
-Leg-before-wicket (LBW) review for cricket with one phone. Film a ball from behind the batter's stumps, mark the stumps, and
-see where it pitched, where it hit the batter and if it would have gone on to hit the stumps.
+Was it out? Leg-before-wicket (LBW) review for cricket with one phone. Put the phone on a tripod in the umpire's place, press
+the red ball after each delivery, and see where it pitched, where it hit the batter and if it would have hit the stumps.
 
 It is for coaching and practice, not for umpiring a match. One phone sees less than the cameras round a real ground, so many
 balls get no call: when it isn't sure, it says so. It can't tell bat from pad, so on an Out it asks you.
 
-| Out | The ball at the stumps | Not out | How to film |
+| Filming | Out | Not out | How to film |
 |---|---|---|---|
-| ![An Out, seen from behind](docs/images/1_out.png) | ![The ball hitting the stumps](docs/images/2_stumps.png) | ![A Not out](docs/images/3_not_out.png) | ![How to film](docs/images/4_how_to_film.png) |
+| ![The app filming, with one big button](docs/images/2_filming.png) | ![An Out, with the ball on its way into the stumps](docs/images/1_out.png) | ![A Not out](docs/images/3_not_out.png) | ![How to film](docs/images/4_how_to_film.png) |
 
-- **Android:** get the [latest version](https://github.com/kafle1/pocket-drs/releases/latest). `pocket-drs-arm64.apk` works on
-  almost every phone.
+- **Android:** [download the app](https://pocket-drs.pages.dev/get/pocket-drs-arm64.apk). For an older phone, take
+  [this one](https://pocket-drs.pages.dev/get/pocket-drs-arm32.apk).
 - **iPhone or any other phone:** use the [website](https://pocket-drs-app.web.app).
 
-Every account gets 5 free reviews a day.
+Every account gets 5 free balls a day.
 
 [User guide](docs/GUIDE.md) and [privacy policy](docs/privacy-policy.md)
 
