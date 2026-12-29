@@ -1,6 +1,6 @@
 # Pocket DRS privacy policy
 
-Last updated: 28 December 2026
+Last updated: 30 December 2026
 
 This page explains what Pocket DRS collects, why, and how long it keeps it. Pocket DRS has no ads
 and never sells your data.
@@ -62,8 +62,9 @@ every app that uses it, such as the phone or browser model, the app version and 
 
 ## Looking for a newer app
 
-When it opens, at most once an hour, the Android app asks our download page on Cloudflare for the number of the newest
-version. Only your network address goes along, as with any web page.
+When it opens, the Android app asks our download page on Cloudflare for the number of the newest version. After an answer it
+waits at least an hour, without one it asks again every minute. If you tap Update, the new app comes from the same page. Only
+your network address goes along, as with any web page.
 
 ## What stays on your phone
 
