@@ -17,7 +17,10 @@ Pocket DRS runs on Android 7.1.1 or newer.
   can't be installed.
 
 Open the file on your phone and allow installs from your browser when Android asks. You can look around first.
-The app asks you to sign in with Google when you film your first ball, and tells you when a newer version is out.
+The app asks you to sign in with Google when you film your first ball.
+
+When there is a newer version, "Update to" and its number show on the start screen. Tap it and the app downloads it. The first
+time, your phone has to allow it: turn the switch on and go back. Nothing you saved is lost.
 
 On an iPhone, or any phone without the app, open [the website](https://pocket-drs-app.web.app) in
 Safari or Chrome. Google sign-in doesn't work inside the Instagram, Facebook or Messenger browser.
