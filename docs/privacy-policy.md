@@ -1,9 +1,11 @@
 # Pocket DRS privacy policy
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
 This page explains what Pocket DRS collects, why, and how long it keeps it. Pocket DRS has no ads
 and never sells your data.
+
+Pocket DRS is a product of [Saarathi Academy](https://saarathiacademy.com.np), Kathmandu.
 
 ## Signing in
 
@@ -91,7 +93,7 @@ The app doesn't use the microphone or your location.
 
 ## Deleting your account
 
-Delete your account in the app under Settings, or at https://pocket-drs-app.web.app/delete-account
+Delete your account in the app under Settings, or at https://pocketdrs.saarathiacademy.com.np/delete-account
 after signing in. Either way the server deletes your account details, your review records and any
 result it still holds straight away, stops any review still running, and deletes your Google
 sign-in from Pocket DRS. Deleting in the app also removes the reviews saved on that phone. Backups
@@ -109,7 +111,7 @@ think a child has signed in, contact us and we will delete the account.
 
 ## Contact
 
-Email: contact.me.kafle@gmail.com
+Saarathi Academy, Kathmandu. Email: info@saarathiacademy.com.np
 
 ## Changes
 

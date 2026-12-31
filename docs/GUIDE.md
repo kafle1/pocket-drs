@@ -8,6 +8,9 @@ It is for coaching and practice, not for umpiring a match. It uses one camera wh
 use several, and it hasn't been measured against one of them. It can't tell bat from pad, so on an Out it
 asks you if the ball hit the pad first. It can't see a no ball either, so watch the bowler's foot yourself.
 
+Pocket DRS is a product of [Saarathi Academy](https://saarathiacademy.com.np), Kathmandu. Questions go to
+info@saarathiacademy.com.np.
+
 ## Get the app
 
 Pocket DRS runs on Android 7.1.1 or newer.
@@ -22,7 +25,7 @@ The app asks you to sign in with Google when you film your first ball.
 When there is a newer version, "Update to" and its number show on the start screen. Tap it and the app downloads it. The first
 time, your phone has to allow it: turn the switch on and go back. Nothing you saved is lost.
 
-On an iPhone, or any phone without the app, open [the website](https://pocket-drs-app.web.app) in
+On an iPhone, or any phone without the app, open [the website](https://pocketdrs.saarathiacademy.com.np) in
 Safari or Chrome. Google sign-in doesn't work inside the Instagram, Facebook or Messenger browser.
 
 Every account gets 5 free balls a day, and so does every phone, so a shared phone runs out after
@@ -138,4 +141,4 @@ It has no camera page of its own, no day page and no voice.
 
 The server deletes your video once it has checked it, and the result after a day. The
 [privacy policy](privacy-policy.md) says exactly what leaves your phone. Delete your account in
-**Settings**, or at [pocket-drs-app.web.app/delete-account](https://pocket-drs-app.web.app/delete-account).
+**Settings**, or at [pocketdrs.saarathiacademy.com.np/delete-account](https://pocketdrs.saarathiacademy.com.np/delete-account).

@@ -12,9 +12,11 @@ balls get no call: when it isn't sure, it says so. It can't tell bat from pad, s
 
 - **Android:** [download the app](https://pocket-drs.pages.dev/get/pocket-drs-arm64.apk). For an older phone, take
   [this one](https://pocket-drs.pages.dev/get/pocket-drs-arm32.apk).
-- **iPhone or any other phone:** use the [website](https://pocket-drs-app.web.app).
+- **iPhone or any other phone:** use the [website](https://pocketdrs.saarathiacademy.com.np).
 
 Every account gets 5 free balls a day.
+
+Pocket DRS is a product of [Saarathi Academy](https://saarathiacademy.com.np), Kathmandu.
 
 [User guide](docs/GUIDE.md) and [privacy policy](docs/privacy-policy.md)
 
