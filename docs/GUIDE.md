@@ -15,8 +15,8 @@ info@saarathiacademy.com.np.
 
 Pocket DRS runs on Android 7.1.1 or newer.
 
-- [Download it](https://pocket-drs.pages.dev/get/pocket-drs-arm64.apk) for most phones. Start with this one.
-- [Download it for an older phone](https://pocket-drs.pages.dev/get/pocket-drs-arm32.apk), if Android says the first file
+- [Download it](https://pocketdrs.saarathiacademy.com.np/get/pocket-drs-arm64.apk) for most phones. Start with this one.
+- [Download it for an older phone](https://pocketdrs.saarathiacademy.com.np/get/pocket-drs-arm32.apk), if Android says the first file
   can't be installed.
 
 Open the file on your phone and allow installs from your browser when Android asks. You can look around first.

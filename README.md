@@ -10,8 +10,8 @@ balls get no call: when it isn't sure, it says so. It can't tell bat from pad, s
 |---|---|---|---|
 | ![The app filming, with one big button](docs/images/2_filming.png) | ![An Out, with the ball on its way into the stumps](docs/images/1_out.png) | ![A Not out](docs/images/3_not_out.png) | ![How to film](docs/images/4_how_to_film.png) |
 
-- **Android:** [download the app](https://pocket-drs.pages.dev/get/pocket-drs-arm64.apk). For an older phone, take
-  [this one](https://pocket-drs.pages.dev/get/pocket-drs-arm32.apk).
+- **Android:** [download the app](https://pocketdrs.saarathiacademy.com.np/get/pocket-drs-arm64.apk). For an older phone, take
+  [this one](https://pocketdrs.saarathiacademy.com.np/get/pocket-drs-arm32.apk).
 - **iPhone or any other phone:** use the [website](https://pocketdrs.saarathiacademy.com.np).
 
 Every account gets 5 free balls a day.
